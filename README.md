@@ -1,7 +1,7 @@
-# Manifesto Icon Generator 🚀
+# Manifesto Icon Generator 
 
 <!--toc:start-->
-* [Manifesto Icon Generator 🚀](#manifesto-icon-generator-🚀)
+* [Manifesto Icon Generator ](#manifesto-icon-generator)
   * [Why `ffmpeg`?](#why-ffmpeg)
   * [System Requirements](#system-requirements)
     * [Installation Instructions:](#installation-instructions)
