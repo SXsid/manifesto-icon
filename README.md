@@ -76,13 +76,13 @@ npx @shekharsid/manifesto-icon
 Pass the input file and output directory as arguments:
 
 ```bash
-npx @shekharsid/manifesto-icon <path-to-source-image> [output-directory]
+npx @shekharsid/manifesto-icon@latest <path-to-source-image> [output-directory]
 ```
 
 *Example:*
 
 ```bash
-npx @shekharsid/manifesto-icon ~/Desktop/logo.png ./icons
+npx @shekharsid/manifesto-icon@latest ~/Desktop/logo.png ./icons
 ```
 
 ### 3. Help Options
@@ -90,7 +90,7 @@ npx @shekharsid/manifesto-icon ~/Desktop/logo.png ./icons
 To view usage details and examples:
 
 ```bash
-npx @shekharsid/manifesto-icon --help
+npx @shekharsid/manifesto-icon@latest --help
 ```
 
 ## License
