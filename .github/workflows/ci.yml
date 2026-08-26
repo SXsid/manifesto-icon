@@ -19,6 +19,9 @@ jobs:
         with:
           node-version: 24
 
+      - name: Set up FFmpeg
+        uses: federicocarboni/setup-ffmpeg@v3
+
       - name: Install dependencies
         run: npm install
 
