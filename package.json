@@ -1,0 +1,21 @@
+{
+  "name": "@shekharsid/manifesto-icon",
+  "version": "1.0.2",
+  "description": "Generate standard extension icons from a single source image using ffmpeg",
+  "main": "index.js",
+  "bin": {
+    "manifesto-icon": "./index.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "icon",
+    "generator",
+    "cli",
+    "ffmpeg",
+    "manifest"
+  ],
+  "license": "MIT"
+}
