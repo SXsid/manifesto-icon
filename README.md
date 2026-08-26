@@ -1,6 +1,7 @@
 # Manifesto Icon Generator 
 
 <!--toc:start-->
+<<<<<<< HEAD
 * [Manifesto Icon Generator ](#manifesto-icon-generator)
   * [Why `ffmpeg`?](#why-ffmpeg)
   * [System Requirements](#system-requirements)
@@ -10,7 +11,6 @@
     * [2. Direct Command Line Mode](#2-direct-command-line-mode)
     * [3. Help Options](#3-help-options)
   * [License](#license)
-<!--toc:end-->
 
 A lightweight, zero-dependency Node.js CLI tool to generate the standard set of manifest icons from a single source image using `ffmpeg`.
 

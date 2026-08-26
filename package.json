@@ -1,6 +1,6 @@
 {
   "name": "@shekharsid/manifesto-icon",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Generate standard extension icons from a single source image using ffmpeg",
   "main": "index.js",
   "bin": {
@@ -10,6 +10,17 @@
   "engines": {
     "node": ">=16.0.0"
   },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SXsid/manifesto-icon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SXsid/manifesto-icon/issues"
+  },
+  "homepage": "https://github.com/SXsid/manifesto-icon#readme",
   "keywords": [
     "icon",
     "generator",
